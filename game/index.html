@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostlight Patrol — aurora supply-drop flight</title>
+<meta name="description" content="Fly the aurora-night patrol down a frozen fjord: drop supply crates into the lit circles, then land on the home ice strip.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <section id="title-screen" class="overlay">
+    <div class="card">
+      <p class="kicker">AURORA NIGHT · FROZEN FJORD · EIGHT CAMPS WAITING</p>
+      <h1>FROSTLIGHT<br>PATROL</h1>
+      <p class="mission">
+        Fly the ski-plane down the frozen fjord and drop supply crates into
+        the eight lit circles on the ice — mind the wind, watch the fuel —
+        then land slow and flat on the home ice strip.
+      </p>
+      <ul class="controls">
+        <li><strong>Mouse</strong> or <strong>← → ↑ ↓</strong> steer, climb and dive</li>
+        <li><strong>W / S</strong> throttle · <strong>Shift</strong> boost · <strong>B</strong> brake</li>
+        <li><strong>Space</strong> or <strong>click</strong> drop a crate — the ring on the ice is where it will land</li>
+        <li><strong>R</strong> restart · <strong>P</strong> pause · <strong>M</strong> mute</li>
+      </ul>
+      <button id="start-btn" type="button">TAKE OFF</button>
+      <p class="fine">Bullseyes and combos score big. Every camp supplied buys fuel. The aurora does the rest.</p>
+    </div>
+  </section>
+
+  <section id="end-screen" class="overlay hidden">
+    <div class="card">
+      <p class="kicker">FROSTLIGHT PATROL</p>
+      <h1 id="end-title">HOME SAFE</h1>
+      <p class="mission" id="end-reason"></p>
+      <div class="stats" id="end-stats"></div>
+      <button id="again-btn" type="button">FLY AGAIN</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
